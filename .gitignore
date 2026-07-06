@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+elbow_silhouette.png
+pca_clusters.png
+cluster_vs_species.png
