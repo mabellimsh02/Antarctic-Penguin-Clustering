@@ -4,6 +4,12 @@ Unsupervised clustering of the Palmer Penguins dataset by physical measurements
 alone (culmen/bill length, bill depth, flipper length, body mass) - species
 labels are never seen by the model, only used afterward as a sanity check.
 
+## Data
+
+[Palmer Penguins](https://allisonhorst.github.io/palmerpenguins/), 344
+observations across three species (Adelie, Chinstrap, Gentoo) from three
+islands in the Palmer Archipelago, Antarctica.
+
 ## Setup
 
 ```bash
